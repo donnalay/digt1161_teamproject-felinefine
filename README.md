@@ -10,4 +10,4 @@
     - [Design: User Stories & Acceptance](docs/design/user-stories.md)
     - [Design: Architecture & Commponents](docs/design/architecture.md)
     - [Design: Data & Content](docs/design/data-content.md)
-    - [Design: Risks & Constraints](docds/design/risks-contraints.md)
+    - [Design: Risks & Constraints](docds/design/risk-contraints.md)
