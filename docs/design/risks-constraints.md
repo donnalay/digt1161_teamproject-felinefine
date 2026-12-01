@@ -1,7 +1,7 @@
-# Risks and Constraints
+# Risks & Constraints
 Since we are prototyping the eClass experience over about 26 weeks rather than building a working app, the constraints and risks below focus on our time, team capacity, access to users for testing, and how clearly the prototype shows the redesigned experience.
 
-## Project Constraints
+## Constraints
 
 1. **Fixed timeline:** About 26 weeks (Sept 2026 – April 2027), with fixed course deliverable dates.
 2. **Small, part-time team:** Three students balancing this project with other courses, exams, and work.
@@ -10,7 +10,7 @@ Since we are prototyping the eClass experience over about 26 weeks rather than b
 5. **No budget:** Free or education-licensed tools only (e.g., Figma).
 6. **No real personal data:** All research is anonymized and all prototype content uses sample data.
 
-## Key Risks
+## Risks
 Potential problems (risks), how likely they are, how big the impact would be, and what you’ll do to prevent/handle them
 | # | Risk | Likelihood | Impact | Mitigation | Owner |
 |---|---|---|---|---|---|
