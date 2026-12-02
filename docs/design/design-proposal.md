@@ -373,7 +373,7 @@ We also included different states for interactive elements, such as when a user 
 
 ### 7.1 Prototype Architecture
 
-![Prototype architecture](images/image2.png)
+- [Prototype Architecture Diagram](https://github.com/donnalay/digt1161_teamproject-felinefine/blob/main/docs/design/Prototype%20Architecture%20Diagram.png)
 
 The deliverable is a Figma prototype with separate professor and student flows built from a shared set of design components. Linked screens demonstrate content creation, availability, navigation, deadlines, and grade views. Fictional data supplies all examples. GitHub stores project documentation and tracks issues, milestones, and reviews.
 
