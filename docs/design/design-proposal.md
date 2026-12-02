@@ -208,7 +208,7 @@ We also looked at the contrast between some of our main colours. For example, ou
 
 ### 4.1 Sitemap / Navigation
 
-![Sitemap and navigation](images/image1.png)
+- [Sitemap and navigation](https://github.com/donnalay/digt1161_teamproject-felinefine/blob/main/docs/design/Sitemap%20Navigation%20Diagram.png)
 
 ### 4.2 Content / Data Model
 
