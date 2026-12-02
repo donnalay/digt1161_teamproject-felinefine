@@ -1,4 +1,4 @@
-# FelineFine Design Proposal
+# eClass Experience Redesign Design Proposal
 
 | Course       | DIGT1161: Communication & Teamwork in Software Development                                                                 |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------- |
